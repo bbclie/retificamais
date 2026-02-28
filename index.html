@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Retificadora de motores automotivos de alta precisão. Especialistas em recuperação completa de motores a diesel e gasolina para automóveis e veículos pesados." />
+  <meta name="keywords" content="retífica de motores, retificadora, motor diesel, motor gasolina, virabrequim, cabeçote, pistão, usinagem" />
+  <title>PrecisionEngine — Retífica de Motores de Alta Precisão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navegação móvel">
+  <button class="mobile-close" id="mobileClose" aria-label="Fechar menu">✕</button>
+  <a href="#sobre" onclick="closeMobile()">Sobre</a>
+  <a href="#servicos" onclick="closeMobile()">Serviços</a>
+  <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
+  <a href="#contato" onclick="closeMobile()">Contato</a>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav" aria-label="Navegação principal">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo" aria-label="PrecisionEngine - Início">
+      Precision<span>Engine</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#diferenciais">Diferenciais</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="#contato" class="nav-cta">Solicitar Orçamento</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" aria-label="Apresentação">
+  <div class="hero-bg"></div>
+  <div class="hero-lines">
+    <!-- Abstract engine cross-section lines -->
+    <svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="300" cy="300" r="250" stroke="white" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="180" stroke="white" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="110" stroke="white" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="50" stroke="white" stroke-width="1"/>
+      <line x1="50" y1="300" x2="550" y2="300" stroke="white" stroke-width="0.5"/>
+      <line x1="300" y1="50" x2="300" y2="550" stroke="white" stroke-width="0.5"/>
+      <line x1="123" y1="123" x2="477" y2="477" stroke="white" stroke-width="0.5"/>
+      <line x1="477" y1="123" x2="123" y2="477" stroke="white" stroke-width="0.5"/>
+      <!-- Gear teeth suggestion -->
+      <rect x="280" y="20" width="40" height="30" rx="2" fill="white"/>
+      <rect x="280" y="550" width="40" height="30" rx="2" fill="white"/>
+      <rect x="20" y="280" width="30" height="40" rx="2" fill="white"/>
+      <rect x="550" y="280" width="30" height="40" rx="2" fill="white"/>
+      <rect x="108" y="88" width="30" height="30" rx="2" fill="white" transform="rotate(45 123 103)"/>
+      <rect x="448" y="448" width="30" height="30" rx="2" fill="white" transform="rotate(45 463 463)"/>
+      <path d="M300 250 L320 290 L310 290 L310 350 L290 350 L290 290 L280 290 Z" fill="white"/>
+    </svg>
+    <div class="hero-accent-line"></div>
+  </div>
+
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="hero-badge-dot"></span>
+        Especialistas em Motores Automotivos
+      </div>
+      <h1 class="hero-title reveal reveal-delay-1">
+        Retífica de Motores<br><em>com Precisão</em><br>de Fábrica
+      </h1>
+      <p class="hero-subtitle reveal reveal-delay-2">
+        Especialistas em recuperação completa de motores a diesel e gasolina para automóveis e veículos pesados. Qualidade que dura gerações.
+      </p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#contato" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1.08h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91A16 16 0 0015.09 17.91l1.19-1.19a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Solicite Orçamento Agora
+        </a>
+        <a href="#servicos" class="btn btn-outline">Conhecer Serviços</a>
+      </div>
+    </div>
+
+    <div class="hero-stats reveal reveal-delay-4">
+      <div class="hero-stat">
+        <div class="hero-stat-num">15<span>+</span></div>
+        <div class="hero-stat-label">Anos de Experiência</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">2.5k<span>+</span></div>
+        <div class="hero-stat-label">Motores Retificados</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">1<span> ano</span></div>
+        <div class="hero-stat-label">Garantia de Serviço</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">100<span>%</span></div>
+        <div class="hero-stat-label">Precisão de Fábrica</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" aria-label="Sobre nós">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-text">
+        <div class="section-label reveal">Quem Somos</div>
+        <h2 class="sobre-heading reveal reveal-delay-1">
+          Tradição em<br><em>Precisão</em> Mecânica
+        </h2>
+        <div class="reveal reveal-delay-2">
+          <p>Há mais de <strong>15 anos no mercado</strong>, somos referência regional em retífica de motores automotivos. Nossa equipe de técnicos certificados combina experiência prática com tecnologia de ponta para devolver ao seu motor o desempenho original de fábrica.</p>
+          <p>Utilizamos <strong>equipamentos CNC de alta precisão</strong>, bancos de balanceamento computadorizados e instrumentação calibrada para garantir tolerâncias mínimas em cada peça processada. Cada motor que sai de nossa oficina é testado e documentado.</p>
+          <p>Nosso compromisso vai além da retífica: oferecemos diagnóstico completo, consultoria técnica e um programa de garantia real que protege seu investimento. Para nós, <strong>qualidade não é promessa — é resultado mensurável</strong>.</p>
+        </div>
+        <div class="sobre-metrics reveal reveal-delay-3">
+          <div class="sobre-metric">
+            <div class="sobre-metric-num">15+</div>
+            <div class="sobre-metric-label">Anos no Mercado</div>
+          </div>
+          <div class="sobre-metric">
+            <div class="sobre-metric-num">2.5k+</div>
+            <div class="sobre-metric-label">Motores Retificados</div>
+          </div>
+          <div class="sobre-metric">
+            <div class="sobre-metric-num">1 ano</div>
+            <div class="sobre-metric-label">Garantia Real</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sobre-visual reveal reveal-delay-2">
+        <div class="sobre-img-wrap" role="img" aria-label="Componentes de motor em usinagem de precisão">
+          <div class="sobre-img-inner">
+            <svg class="sobre-gear-svg" width="340" height="340" viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Crankshaft abstract -->
+              <circle cx="170" cy="170" r="140" stroke="white" stroke-width="1.5"/>
+              <circle cx="170" cy="170" r="90" stroke="white" stroke-width="1"/>
+              <circle cx="170" cy="170" r="35" stroke="white" stroke-width="2"/>
+              <circle cx="170" cy="170" r="15" fill="white" opacity=".5"/>
+              <!-- Connecting rods -->
+              <line x1="170" y1="30" x2="170" y2="135" stroke="white" stroke-width="3"/>
+              <line x1="170" y1="205" x2="170" y2="310" stroke="white" stroke-width="3"/>
+              <line x1="30" y1="170" x2="135" y2="170" stroke="white" stroke-width="3"/>
+              <line x1="205" y1="170" x2="310" y2="170" stroke="white" stroke-width="3"/>
+              <!-- Piston heads -->
+              <rect x="150" y="10" width="40" height="28" rx="4" fill="white"/>
+              <rect x="150" y="302" width="40" height="28" rx="4" fill="white"/>
+              <rect x="10" y="150" width="28" height="40" rx="4" fill="white"/>
+              <rect x="302" y="150" width="28" height="40" rx="4" fill="white"/>
+              <!-- Gear teeth outer -->
+              <rect x="148" y="195" width="44" height="12" rx="2" stroke="white" stroke-width="1" fill="none"/>
+              <!-- Rings -->
+              <circle cx="170" cy="170" r="60" stroke="white" stroke-width="0.5" stroke-dasharray="4 4"/>
+              <circle cx="170" cy="170" r="115" stroke="white" stroke-width="0.5" stroke-dasharray="8 4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="sobre-badge" aria-label="15 anos de experiência">
+          <div class="sobre-badge-num">15+</div>
+          <div class="sobre-badge-text">Anos de<br>Excelência</div>
+        </div>
+        <div class="sobre-accent" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" aria-label="Nossos serviços">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label reveal">Nossos Serviços</div>
+      <h2 class="section-title reveal reveal-delay-1">O Motor que você precisa,<br>com a precisão que merece</h2>
+      <p class="section-desc reveal reveal-delay-2">Cada serviço é executado com tolerâncias de precisão e materiais de primeira linha, respeitando as especificações originais do fabricante.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <article class="service-card reveal">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+        </svg>
+        <h3 class="service-title">Retífica Completa de Motor</h3>
+        <p class="service-desc">Recuperação total do conjunto motor: bloco, virabrequim, bielas, pistões e camisas. Usinagem dentro das tolerâncias de fábrica com medições micrométrica.</p>
+        <span class="service-benefit">Restaura compressão e reduz consumo</span>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="service-card reveal reveal-delay-1">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/>
+        </svg>
+        <h3 class="service-title">Retífica de Cabeçote</h3>
+        <p class="service-desc">Recuperação de válvulas, sedes e guias, polimento da face de selagem e teste de estanqueidade com máquina específica. Sem vazamentos garantido.</p>
+        <span class="service-benefit">Elimina consumo de água e óleo</span>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="service-card reveal reveal-delay-2">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+        </svg>
+        <h3 class="service-title">Balanceamento de Virabrequim</h3>
+        <p class="service-desc">Polimento e balanceamento dinâmico do virabrequim e comandos em banco computadorizado. Vibração eliminada com precisão de 0,001mm.</p>
+        <span class="service-benefit">Prolonga vida útil e suaviza funcionamento</span>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="service-card reveal reveal-delay-1">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/>
+        </svg>
+        <h3 class="service-title">Diesel e Gasolina — Nacionais e Importados</h3>
+        <p class="service-desc">Atendemos motores de carros e caminhões nacionais e importados, ciclo Otto e Diesel, motores turbo, aspirados e multicilíndros de alta performance.</p>
+        <span class="service-benefit">Cobertura total de marcas e modelos</span>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="service-card reveal reveal-delay-2">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+        </svg>
+        <h3 class="service-title">Montagem e Instalação</h3>
+        <p class="service-desc">Remoção, montagem completa com peças novas e instalação do motor no veículo. Partida supervisionada e folha de garantia emitida no ato.</p>
+        <span class="service-benefit">Serviço completo, chave na mão</span>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="service-card reveal reveal-delay-3">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+        </svg>
+        <h3 class="service-title">Diagnóstico e Usinagem de Precisão</h3>
+        <p class="service-desc">Diagnóstico avançado com equipamentos eletrônicos, recuperação de peças, brunimento de cilindros e usinagem de precisão por encomenda.</p>
+        <span class="service-benefit">Diagnóstico gratuito na avaliação</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais" aria-label="Por que nos escolher">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label reveal">Por que Escolher a PrecisionEngine</div>
+      <h2 class="section-title reveal reveal-delay-1">Diferenciais que fazem<br>a diferença no resultado</h2>
+      <p class="section-desc reveal reveal-delay-2">Nossa excelência não é uma promessa de marketing — está documentada em cada motor que retifica saiu da nossa oficina.</p>
+    </div>
+
+    <div class="diff-grid">
+      <div class="diff-card reveal">
+        <div class="diff-num">01</div>
+        <h3 class="diff-title">Equipamentos CNC de Alta Precisão</h3>
+        <p class="diff-text">Tornos, fresadoras e brunidoras CNC modernos garantem tolerâncias de até 0,001mm, impossíveis de atingir manualmente.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-1">
+        <div class="diff-num">02</div>
+        <h3 class="diff-title">Peças Originais ou de Linha Primária</h3>
+        <p class="diff-text">Utilizamos apenas peças de fabricantes homologados pelos montadores, sem compromisso com o preço do serviço.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-2">
+        <div class="diff-num">03</div>
+        <h3 class="diff-title">Diagnóstico Gratuito na Avaliação</h3>
+        <p class="diff-text">Antes do orçamento, realizamos diagnóstico completo sem custo. Você sabe exatamente o que precisa ser feito e por quê.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-1">
+        <div class="diff-num">04</div>
+        <h3 class="diff-title">Prazo Cumprido, Sempre</h3>
+        <p class="diff-text">Cada ordem de serviço tem prazo definido e comunicação transparente. Sem surpresas e sem atrasos não justificados.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-2">
+        <div class="diff-num">05</div>
+        <h3 class="diff-title">Garantia Real por Escrito</h3>
+        <p class="diff-text">Emitimos certificado de garantia de até 12 meses ou 20.000 km, com cobertura real e assistência técnica pós-entrega.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-3">
+        <div class="diff-num">06</div>
+        <h3 class="diff-title">Atendimento Técnico Especializado</h3>
+        <p class="diff-text">Nossa equipe tem formação técnica automotiva e atualização contínua. Você fala diretamente com quem vai trabalhar no seu motor.</p>
+      </div>
+    </div>
+
+    <!-- Background ornament -->
+    <svg class="diff-bg-ornament" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+      <circle cx="200" cy="200" r="180" stroke="white" stroke-width="1"/>
+      <circle cx="200" cy="200" r="120" stroke="white" stroke-width="1"/>
+      <circle cx="200" cy="200" r="60" stroke="white" stroke-width="1"/>
+    </svg>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section id="cta-strip" aria-label="Chamada para ação">
+  <div class="container">
+    <div class="cta-strip-inner">
+      <p class="cta-strip-text reveal">
+        Seu motor merece cuidado<br>de quem entende de verdade.
+      </p>
+      <a href="#contato" class="btn btn-white reveal reveal-delay-2">
+        Solicitar Orçamento Gratuito
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" aria-label="Entre em contato">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label reveal">Fale Conosco</div>
+      <h2 class="section-title reveal reveal-delay-1">Solicite seu orçamento<br>sem compromisso</h2>
+    </div>
+
+    <div class="contato-grid">
+      <!-- Formulário -->
+      <div class="reveal">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nome completo</label>
+              <input type="text" id="name" name="name" placeholder="João da Silva" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">WhatsApp / Telefone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" autocomplete="tel" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="vehicle">Veículo e modelo do motor</label>
+            <input type="text" id="vehicle" name="vehicle" placeholder="Ex: Ford Cargo 2422 — Motor Cummins ISB" />
+          </div>
+          <div class="form-group">
+            <label for="service">Serviço de interesse</label>
+            <select id="service" name="service">
+              <option value="">Selecione o serviço</option>
+              <option>Retífica completa de motor</option>
+              <option>Retífica de cabeçote</option>
+              <option>Balanceamento de virabrequim</option>
+              <option>Montagem e instalação</option>
+              <option>Diagnóstico e usinagem</option>
+              <option>Outro / não sei</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Descreva o problema ou necessidade</label>
+            <textarea id="message" name="message" placeholder="Ex: Motor consumindo óleo, perda de potência, barulho metálico..."></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar Mensagem
+            </button>
+            <p class="form-note">Retornamos em até 2 horas úteis. Diagnóstico inicial sem custo.</p>
+          </div>
+        </form>
+      </div>
+
+      <!-- Info Sidebar -->
+      <div class="contact-info reveal reveal-delay-2">
+        <div class="contact-block">
+          <p class="contact-block-label">Endereço</p>
+          <p class="contact-block-value">Rua das Indústrias, 1.247<br>Bairro Industrial — Sua Cidade, UF<br>CEP 00.000-000</p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-block-label">Telefone &amp; WhatsApp</p>
+          <p class="contact-block-value">
+            <a href="tel:+5511900000000">(11) 3000-0000</a><br>
+            <a href="https://wa.me/5511900000000" target="_blank" rel="noopener">(11) 90000-0000</a>
+          </p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-block-label">E-mail</p>
+          <p class="contact-block-value">
+            <a href="mailto:contato@precisionengine.com.br">contato@precisionengine.com.br</a>
+          </p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-block-label">Horário de Atendimento</p>
+          <p class="contact-block-value">Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 13h</p>
+        </div>
+
+        <a href="https://wa.me/5511900000000" target="_blank" rel="noopener" class="whatsapp-cta">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar pelo WhatsApp agora
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">Precision<span>Engine</span></a>
+        <p>Retificadora automotiva de alta precisão. Especialistas em motores a diesel e gasolina para carros e veículos pesados. Tecnologia e experiência a serviço do seu motor.</p>
+        <div class="social-links" aria-label="Redes sociais">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Retífica de Motor</a></li>
+          <li><a href="#servicos">Retífica de Cabeçote</a></li>
+          <li><a href="#servicos">Balanceamento</a></li>
+          <li><a href="#servicos">Motores Diesel</a></li>
+          <li><a href="#servicos">Diagnóstico</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <address>
+          <strong>Endereço</strong>
+          Rua das Indústrias, 1.247<br>
+          Bairro Industrial — Sua Cidade, UF<br><br>
+          <strong>Telefone</strong>
+          (11) 3000-0000<br>
+          (11) 90000-0000 (WhatsApp)<br><br>
+          <strong>Horário</strong>
+          Seg–Sex: 8h às 18h<br>
+          Sábado: 8h às 13h
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 PrecisionEngine. Todos os direitos reservados.</p>
+      <p>Desenvolvido com <strong style="color:var(--red)">precisão técnica</strong> e excelência.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
